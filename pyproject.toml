@@ -1,0 +1,12 @@
+[project]
+name = "customer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "ixbrokercustomer",
+]
+
+[tool.uv.sources]
+ixbrokercustomer = { path = "../IXBrokerCustomer/build/Release/ixbrokercustomer-1.0.0-py3-none-any.whl" }
